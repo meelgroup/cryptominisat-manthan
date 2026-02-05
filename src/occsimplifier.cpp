@@ -33,7 +33,9 @@ THE SOFTWARE.
 #include <limits>
 #include <cmath>
 #include <functional>
+#if defined(__x86_64__) || defined(__i386__)
 #include <immintrin.h>
+#endif
 
 
 #include "popcnt.h"

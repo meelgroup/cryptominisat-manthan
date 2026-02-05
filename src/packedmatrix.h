@@ -33,7 +33,9 @@ THE SOFTWARE.
 #include <algorithm>
 #include <cstdint>
 #include "packedrow.h"
+#if defined(__x86_64__) || defined(__i386__)
 #include <immintrin.h>
+#endif
 
 //#define DEBUG_MATRIX
 
