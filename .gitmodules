@@ -1,42 +1,42 @@
 [submodule "utils/OutputCheck"]
 	path = utils/OutputCheck
-	url = git@github.com:stp/OutputCheck.git
+	url = https://github.com/stp/OutputCheck
 [submodule "utils/gtest"]
 	path = utils/gtest
-	url = git@github.com:stp/googletest.git
+	url = https://github.com/stp/googletest
 [submodule "utils/cnf-utils"]
 	path = utils/cnf-utils
-	url = git@github.com:msoos/cnf-utils.git
+	url = https://github.com/msoos/cnf-utils
 [submodule "utils/sha1-sat"]
 	path = utils/sha1-sat
-	url = git@github.com:msoos/sha1-sat.git
+	url = https://github.com/msoos/sha1-sat
 [submodule "web/dygraphs"]
 	path = web/dygraphs
-	url = git@github.com:danvk/dygraphs.git
+	url = https://github.com/danvk/dygraphs
 	ignore = dirty
 [submodule "utils/licensecheck"]
 	path = utils/licensecheck
-	url = git@github.com:msoos/licensecheck.git
+	url = https://github.com/msoos/licensecheck
 [submodule "scripts/build_scripts"]
 	path = scripts/build_scripts
-	url = git@github.com:msoos/cryptominisat_build.git
+	url = https://github.com/msoos/cryptominisat_build
 [submodule "utils/drat-trim"]
 	path = utils/drat-trim
-	url = git@github.com:msoos/drat-trim.git
+	url = https://github.com/msoos/drat-trim
 [submodule "utils/minisat_only_elim_and_subsume"]
 	path = utils/minisat_only_elim_and_subsume
-	url = git@github.com:msoos/minisat.git
+	url = https://github.com/msoos/minisat
 	branch = only_elim_and_subsume
 [submodule "tests/simp-checks/simplifiy_testfiles"]
 	path = tests/simp-checks/simplifiy_testfiles
-	url = git@github.com:msoos/simplifiy_testfiles.git
+	url = https://github.com/msoos/simplifiy_testfiles
 [submodule "minisat-fuzz"]
 	path = utils/minisat
-	url = git@github.com:msoos/minisat.git
+	url = https://github.com/msoos/minisat
 	branch = fuzzer
 [submodule "tests/xor_cnf_tests"]
 	path = tests/xor_cnf_tests
-	url = git@github.com:msoos/xor_testfiles.git
+	url = https://github.com/msoos/xor_testfiles
 [submodule "tests/pbsugar"]
 	path = tests/pbsugar
-	url = git@github.com:msoos/pbsugar.git
+	url = https://github.com/msoos/pbsugar
